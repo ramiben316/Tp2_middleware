@@ -93,7 +93,9 @@ Outil utilisé : `change_listing_price`
 
 **Dans les deux cas, c'est le même service métier de l'application qui fait le travail.**
 
-![Comparaison entre Bruno et Antigravity](./captures/comapraisons.png)
+![Comparaison entre Bruno et Antigravity](./captures/compabruno.png)
+
+![Comparaison entre Bruno et Antigravity](./captures/compantigravity.png)
 
 ## 7. Conclusion
 
